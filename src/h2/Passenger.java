@@ -2,10 +2,10 @@ package h2;
 
 public class Passenger {
 
-    private String name; //Name des Passagiers
-    private int planned; //Anzahl der Stationen, die gefahren werden sollen
-    private int visited; //Angefahrenen Stationen
-    private boolean ticket; //genau dann true; wenn der Passagier einen Fahrschein besitzt;
+    public String name; //Name des Passagiers
+    public int planned; //Anzahl der Stationen, die gefahren werden sollen
+    public int visited; //Angefahrenen Stationen
+    public boolean ticket; //genau dann true; wenn der Passagier einen Fahrschein besitzt;
 
     public Passenger(String name,int planned, boolean ticket){
 

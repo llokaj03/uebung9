@@ -3,7 +3,7 @@ import java.util.ArrayList;
 
 public class Bus {
 
-    private ArrayList <Passenger> passengers;
+    public ArrayList <Passenger> passengers;
 
     public Bus(){
         this.passengers = new ArrayList<>();
